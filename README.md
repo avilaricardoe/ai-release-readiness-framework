@@ -23,4 +23,4 @@ It is not a compliance document or a maturity model. It is the process I actuall
 - [model-swap-checklist](https://github.com/avilaricardoe/model-swap-checklist): the same discipline applied to swapping the model underneath an existing feature.
 - [eval-gated-ci](https://github.com/avilaricardoe/eval-gated-ci): a GitHub Action that blocks merge when the eval score regresses.
 
-Maintained by Ricardo Avila, AI delivery lead and senior TPM in Austin, TX. More at [512ai.co](https://512ai.co).
+Maintained by Ricardo Avila. I work as an AI delivery lead and senior TPM in Austin, TX; more at [512ai.co](https://512ai.co).

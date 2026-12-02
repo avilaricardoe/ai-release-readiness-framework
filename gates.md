@@ -7,7 +7,7 @@ Each gate lists entry criteria (what must be true to start), exit criteria (what
 Purpose: prove the feature works at all, end to end, with nothing real attached.
 
 Entry:
-- The behavior spec exists, including the must-always and must-never lists.
+- The behavior spec exists, with the must-always list and the must-never list.
 - A golden set of at least 20 representative inputs exists, with expected outcomes.
 
 Exit:
@@ -15,7 +15,7 @@ Exit:
 - Every must-never case refuses or escalates correctly.
 - Cost per interaction and latency are measured, even roughly.
 
-Evidence: golden set results, cost and latency numbers, the spec version tested.
+Evidence: golden set results, cost numbers, latency numbers, and the spec version tested.
 
 ## Gate 2: Staging
 
@@ -74,4 +74,4 @@ Evidence: the eval schedule, the owner's name, the rollback runbook link.
 
 ## Skipping gates
 
-Allowed. Internal tools with no customer exposure can often go sandbox, pilot, scale. Write the skip and the reason in the worksheet. The rule is not "always run five gates", it is "never skip one silently".
+Allowed. Internal tools with no customer exposure can often go sandbox, pilot, scale. Write the skip and the reason in the worksheet. The rule says one thing only: never skip a gate silently.
